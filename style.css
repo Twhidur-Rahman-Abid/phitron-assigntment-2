@@ -1,0 +1,162 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #f4f4f4;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  border: 3px solid #000;
+  display: inline-block;
+  padding: 10px 20px;
+  background: #fff200;
+}
+
+.header {
+  text-align: center;
+}
+
+.search-box {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 25px 0;
+}
+
+.search-box input {
+  width: 300px;
+  padding: 10px;
+  border: 2px solid black;
+  font-size: 16px;
+}
+
+.search-box button {
+  padding: 10px 20px;
+  border: 2px solid black;
+  background: #00ff90;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  gap: 20px;
+}
+
+#drinkContainer {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border: 3px solid black;
+  padding: 10px;
+}
+
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border: 2px solid black;
+}
+
+.card h3 {
+  margin: 10px 0;
+}
+
+.card p {
+  margin: 8px 0;
+}
+
+.card button {
+  margin-top: 10px;
+  margin-right: 5px;
+  padding: 8px 12px;
+  border: 2px solid black;
+  background: #ff9d00;
+  cursor: pointer;
+}
+
+.sidebar {
+  background: white;
+  border: 4px solid black;
+  padding: 15px;
+  height: fit-content;
+}
+
+.sidebar h2 {
+  margin-bottom: 10px;
+}
+
+.sidebar h3 {
+  margin-bottom: 15px;
+}
+
+table {
+  border: 1px solid rgb(189, 81, 81);
+  min-width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+table,
+th,
+td {
+  border: 1.5px solid black;
+}
+
+th,
+td {
+  padding: 8px;
+  text-align: center;
+}
+
+td img {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.modal-content {
+  width: 420px;
+  background: white;
+  margin: 60px auto;
+  padding: 20px;
+  border: 5px solid black;
+  position: relative;
+}
+
+.modal-content img {
+  width: 100%;
+  border: 2px solid black;
+  margin-bottom: 10px;
+}
+
+.close {
+  position: absolute;
+  right: 15px;
+  top: 10px;
+  font-size: 30px;
+  cursor: pointer;
+  font-weight: bold;
+}

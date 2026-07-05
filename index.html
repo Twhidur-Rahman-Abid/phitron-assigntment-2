@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Assignment 2</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="header">
+      <h1>Cocktail Finder</h1>
+    </div>
+
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Search Drink" />
+      <button id="searchBtn">Search</button>
+    </div>
+
+    <div class="container">
+      <div id="drinkContainer"></div>
+
+      <div class="sidebar">
+        <h2>Carts</h2>
+
+        <h3>Total : <span id="count">0</span></h3>
+
+        <table>
+          <thead>
+            <tr>
+              <th>SL</th>
+              <th>Image</th>
+              <th>Name</th>
+            </tr>
+          </thead>
+
+          <tbody id="cartList"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Modal -->
+
+    <div class="modal" id="modal">
+      <div class="modal-content">
+        <span class="close" id="close">&times;</span>
+
+        <div id="modalBody"></div>
+      </div>
+    </div>
+
+    <script src="index.js"></script>
+  </body>
+</html>
